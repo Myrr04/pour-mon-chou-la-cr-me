@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pour Anas 🩷</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── Fond photos ── -->
+  <div class="bg-photos" aria-hidden="true">
+    <img src="Sans_titre_33_20260615214537.png"  class="bg-photo p1">
+    <img src="IMG_20260609_182519_025.jpg"       class="bg-photo p2">
+    <img src="IMG-20260210-WA0006.jpg"            class="bg-photo p3">
+    <img src="Sans_titre_27_20260514120544.png"  class="bg-photo p4">
+    <img src="IMG-20260426-WA0001.jpg"           class="bg-photo p5">
+  </div>
+
+  <!-- ── Écran 1 : Intro ── -->
+  <div id="intro" class="screen">
+    <div class="card" id="introCard">
+      <div class="card-ornament">♡</div>
+      <h1>Pour toi,<br>mon cœur.</h1>
+      <p>Quelques petits mots que je voulais te dire.<br>J'éspère qu'à partir de maintenant tu arrêteras d'y penser.</p>
+      <button onclick="goToEnvelope()">Continuer ✦</button>
+    </div>
+  </div>
+
+  <!-- ── Écran 2 : Enveloppe + lettre ── -->
+  <div id="enveloppe" class="screen" style="display:none; opacity:0;">
+
+    <div class="hint-text" id="hint">Clique sur le sceau pour l'ouvrir</div>
+
+    <div class="scene" id="scene">
+
+      <!-- Enveloppe -->
+      <div class="env" id="env">
+        <div class="env-body"></div>
+        <div class="env-pocket"></div>
+        <div class="env-flap"  id="envFlap"></div>
+        <div class="seal"      id="seal" onclick="ouvrirLettre()" role="button" tabindex="0" aria-label="Briser le sceau">
+          <span class="seal-glyph">♥</span>
+        </div>
+      </div>
+
+      <!-- Lettre -->
+      <div class="letter" id="letter">
+        <div class="letter-inner" id="letterInner">
+          <div class="l-ornament">❧</div>
+          <div class="l-date">juin 2026</div>
+          <div class="l-text" id="lText"></div>
+          <div class="l-skip" id="lSkip">touche la lettre pour tout lire</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="lettre.js"></script>
+</body>
+</html>
